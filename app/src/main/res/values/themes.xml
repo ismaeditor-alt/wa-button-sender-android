@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WAButtonSender" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/wa_dark_green</item>
+        <item name="android:colorPrimaryDark">@color/wa_dark_green</item>
+        <item name="android:colorAccent">@color/wa_teal_green</item>
+        <item name="android:statusBarColor">@color/wa_dark_green</item>
+    </style>
+</resources>

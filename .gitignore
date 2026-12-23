@@ -1,0 +1,6 @@
+build_native/
+.gradle/
+app/build/
+local.properties
+debug.keystore
+*.idsig

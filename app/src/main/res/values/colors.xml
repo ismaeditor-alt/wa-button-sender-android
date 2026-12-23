@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wa_dark_green">#075E54</color>
+    <color name="wa_teal_green">#128C7E</color>
+    <color name="wa_light_green">#25D366</color>
+    <color name="wa_chat_bg">#ECE5DD</color>
+    <color name="wa_bubble_bg">#FFFFFF</color>
+    <color name="wa_button_text">#00A5F4</color>
+    <color name="wa_divider">#E0E0E0</color>
+    <color name="surface_bg">#F4F6F8</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="error_red">#DC2626</color>
+    <color name="success_green">#15803D</color>
+</resources>
